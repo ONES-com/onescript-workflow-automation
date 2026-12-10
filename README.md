@@ -32,7 +32,7 @@ Install the package through Configuration Center > App management > Uploaded app
 
 ## What's New in v1.3.2
 
-ONEScript v1.3.2 adds daily fixed-time Timer schedules (`HH:mm`, `Asia/Shanghai`) with missed-run policy control, a Task Queue with stop/recovery and downloadable logs for long-running scheduled scripts, a strict current-team `taskPreAction` allowlist for read-only ONESQL and team user-group lookups, automatic `httpEndpoint` script detection with runnable Dry Run defaults, editor autocomplete and compatible-script filtering for REST Endpoints, and fixes for `projectKey` resolution and Resources variable editing.
+ONEScript v1.3.2 adds daily fixed-time Timer schedules (`HH:mm`, `Asia/Shanghai`) with missed-run policy control, a Task Queue with stop/recovery and downloadable logs for long-running scheduled scripts, a strict current-team `taskPreAction` allowlist for read-only ONESQL and team user-group lookups, automatic `httpEndpoint` script detection with runnable Dry Run defaults, editor autocomplete, compatible-script filtering, and one-time credential reveal/copy plus URL copy in the REST Endpoints Call dialog, and fixes for `projectKey` resolution and Resources variable editing.
 
 Recent v1.3 releases also introduced bounded paginated historical indexing for Execute Log and Event Log, configuration export/import with cross-environment ID lookup and mapping, and full trilingual localization for migration dialogs. See the [Changelog](./changelog) for version-specific details.
 
